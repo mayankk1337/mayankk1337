@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Mayank Bhadoriya 👋
 
-<!--
-**mayankk1337/mayankk1337** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full Stack Developer focused on building web applications using React.js, Node.js, Express.js, and MongoDB.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### FileDrive – File Storage Application
+- React.js, Node.js, Express.js, MongoDB
+- File upload and storage system with custom titles and descriptions
+
+### Real-Time Chat Application
+- React.js, Node.js, Socket.IO
+- Real-time messaging and user communication
+
+### Resume Builder
+- React.js, Redux Toolkit
+- Multi-step resume creation application
+
+### Task Manager
+- Node.js, Express.js, MongoDB
+- CRUD operations and REST APIs
+
+## Tech Stack
+- JavaScript
+- React.js
+- Node.js
+- Express.js
+- MongoDB
+- Git
+- GitHub
+- REST APIs
+
+## Connect With Me
+- LinkedIn: linkedin.com/in/mayank-bhadoriya-043211417
+- GitHub: github.com/mayankk1337
